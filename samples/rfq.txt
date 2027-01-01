@@ -1,0 +1,8 @@
+RFQ spec: RFQ-HP-2026-114
+
+Item | Description | Qty
+1 | Hydraulic hose assembly, 1 inch bore, 2 metre length, with end fittings | 120 nos
+2 | Spherical roller bearing, designation 22320 EK (tapered bore). Approved makes: SKF, FAG, NSK, Timken | 40 nos
+3 | Lithium complex EP grease, NLGI grade 2, 18 kg pail | 60 pails
+
+Commercial terms: delivery to mine stores within 21 days of PO. Price validity at least 30 days from quote date. Prices must be firm, in INR, freight to site included (delivered basis). GST at 18% to be shown separately. Payment: 30 days from receipt. Split award by item is permitted. Quotes must be for the specification stated; any deviation must be declared clearly.

@@ -1,0 +1,9 @@
+{
+  "note": "Apex reply from the handout, typed by hand. Only used to check that the RFQ format has a place for each part.",
+  "items": [
+    {"rfq_item": "1", "make": null, "quantity": 120, "price": 3850},
+    {"rfq_item": "2", "make": "SKF", "quantity": 40, "price": 14200},
+    {"rfq_item": "3", "make": null, "quantity": 60, "price": 9800}
+  ],
+  "terms": {"delivery": 18, "validity": 45, "payment": 30, "gst": 18, "freight": "included", "firm_price": null, "specification": null}
+}

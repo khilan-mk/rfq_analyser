@@ -1,0 +1,26 @@
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+
+/data/
+.venv/
+__pycache__/
+.pytest_cache/
+/.gstack/
+.DS_Store
+.env
+.streamlit/secrets.toml
+
+# links into .venv, broken on any other machine
+/.agents/
+/.claude/
+
+# hand-in folder and its zip
+/deliverables/
+/Quote_Desk_Khilan_Popat.zip
+
+# video sources; the finished walkthrough is Walkthrough_video.mp4
+/demo/
+/demo-walkthrough/
+
+# HP's document, not ours to share
+/HP FDE Assessment_ Candidate Handout.pdf

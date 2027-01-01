@@ -1,0 +1,25 @@
+[server]
+headless = false
+showEmailPrompt = false
+address = "localhost"
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+# Colours and font from the approved design
+[theme]
+base = "dark"
+primaryColor = "#FAFAFA"
+backgroundColor = "#0B0C0E"
+secondaryBackgroundColor = "#0B0C0E"
+textColor = "#FAFAFA"
+borderColor = "#5A5D66"
+orangeTextColor = "#FBBF24"
+grayTextColor = "#B4B7C0"
+baseRadius = "6px"
+font = "Geist:https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#141519"

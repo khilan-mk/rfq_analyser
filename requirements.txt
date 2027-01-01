@@ -1,0 +1,7 @@
+streamlit==1.69.0
+pydantic==2.14.4
+pypdf==7.4.2
+pytest==9.2.0
+openpyxl==3.1.5
+pypdfium2==5.16.1
+fpdf2==2.9.0

@@ -1,0 +1,53 @@
+{
+  "id": "000000000114",
+  "state": "saved",
+  "revision": 1,
+  "updated": "2026-12-31T00:00:00+00:00",
+  "name": "Hydraulic spares for mine stores",
+  "description": "Spares for the mine stores: 120 hydraulic hose assemblies, 40 spherical roller bearings and 60 pails of lithium complex EP grease. Delivered to the mine stores within 21 days of PO, with freight included.",
+  "number": "RFQ-HP-2026-114",
+  "items": [
+    {
+      "id": "1",
+      "name": "Hydraulic hose assembly",
+      "must_match": ["1 inch bore", "2 metre", "with end fittings"],
+      "makes": [],
+      "makes_state": "any",
+      "quantity": 120,
+      "unit": "nos",
+      "quotes": ["Hydraulic hose assembly, 1 inch bore, 2 metre length, with end fittings", "120 nos"]
+    },
+    {
+      "id": "2",
+      "name": "Spherical roller bearing",
+      "must_match": ["22320 EK", "tapered bore"],
+      "makes": ["SKF", "FAG", "NSK", "Timken"],
+      "makes_state": "listed",
+      "quantity": 40,
+      "unit": "nos",
+      "quotes": ["Spherical roller bearing, designation 22320 EK (tapered bore). Approved makes: SKF, FAG, NSK, Timken", "40 nos"]
+    },
+    {
+      "id": "3",
+      "name": "Lithium complex EP grease",
+      "must_match": ["NLGI grade 2", "18 kg pail"],
+      "makes": [],
+      "makes_state": "any",
+      "quantity": 60,
+      "unit": "pails",
+      "quotes": ["Lithium complex EP grease, NLGI grade 2, 18 kg pail", "60 pails"]
+    }
+  ],
+  "next_item": 4,
+  "rules": {
+    "delivery": {"limit": 21, "action": "Confirm first", "quotes": ["delivery to mine stores within 21 days of PO"]},
+    "validity": {"limit": 30, "action": "Confirm first", "quotes": ["Price validity at least 30 days from quote date"]},
+    "payment": {"limit": 30, "action": "Confirm first", "quotes": ["Payment: 30 days from receipt"]},
+    "firm_price": {"action": "Note only", "firm": true, "currency": "INR", "quotes": ["Prices must be firm, in INR"]},
+    "specification": {"action": "Not qualified", "quotes": ["Quotes must be for the specification stated"]},
+    "freight": {"action": "Confirm first", "quotes": ["freight to site included (delivered basis)"]},
+    "gst": {"limit": 18, "action": "Confirm first", "quotes": ["GST at 18% to be shown separately"]}
+  },
+  "settings": {"needed": "all", "split": "yes", "split_quote": "Split award by item is permitted.", "scanned": "wait"},
+  "other_terms": []
+}

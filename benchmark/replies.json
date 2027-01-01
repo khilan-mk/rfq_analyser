@@ -1,0 +1,12 @@
+{
+  "Apex": {"files": ["apex_email.txt"], "prices": [3850, 14200, 9800], "total": 1618000, "delivery": 18, "validity": 45, "valid_until": "2026-12-27", "makes": [null, "SKF", null],
+    "issues": []},
+  "Bharat": {"files": ["bharat_quote.docx"], "prices": [4017, 14214, 9682], "total": 1631520, "delivery": 15, "validity": 7, "valid_until": "2026-11-19", "makes": [null, "FAG", null],
+    "issues": ["Valid 7 days, needs 30", "Freight is extra, and an estimate", "Lithium complex EP grease"]},
+  "Kalinga": {"files": ["kalinga_rates.xlsx"], "prices": [3700, 12500, null], "total": 944000, "delivery": 20, "validity": 30, "valid_until": "2026-12-13", "makes": [null, "SKF", null],
+    "issues": ["Ask if ₹14,750 includes GST", "Not quoted"]},
+  "Sunrise": {"files": ["sunrise_scan.pdf"], "prices": [3990, 13950, 9650], "total": 1615800, "delivery": 35, "validity": 30, "valid_until": "2026-12-11", "makes": [null, "NSK", null],
+    "issues": ["Not checked against the scan yet", "Delivery 35 days, limit 21", "Letter O read as zero", "Stated total 15,61,800 does not match its lines, 16,15,800"]},
+  "Meridian": {"files": ["meridian_email.txt", "meridian_terms.pdf"], "prices": [3600, 9900, 8700], "total": 1350000, "delivery": 14, "validity": 60, "valid_until": "2027-01-13", "makes": [null, "TQ", null],
+    "issues": ["100% advance payment", "Price is not firm", "TQ is not an approved make", "22320 EK", "NLGI grade 2"]}
+}
